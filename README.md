@@ -20,7 +20,7 @@ python wsgi.py                   # http://localhost:5000/health
 ## API
 
 | Méthode | Route | Rôle |
-|---|---|---|
+| --- | --- | --- |
 | GET | /health | Santé du service |
 | GET | /notes | Liste des notes |
 | POST | /notes | Crée une note `{"title": "...", "body": "..."}` |
