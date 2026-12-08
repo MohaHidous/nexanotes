@@ -6,7 +6,7 @@ Dépôt GitHub : <https://github.com/MohaHidous/nexanotes>
 ## Jour 1 · Pipeline CI, SAST et secrets
 
 - Lien de la première exécution verte : <https://github.com/MohaHidous/nexanotes/actions/runs/47847208360>
-- Capture de la protection de branche : ![Première exécution verte](screen/capture-vert.png)
+- Capture de la protection de branche : ![Capture de la branche](screen/capture-branch.png)
 - Findings Semgrep (règle, fichier:ligne, décision, justification) :
 - Findings Gitleaks (règle, fichier, décision, justification) :
 
