@@ -7,6 +7,7 @@ Dépôt GitHub : <https://github.com/MohaHidous/nexanotes>
 
 - Lien de la première exécution verte : <https://github.com/MohaHidous/nexanotes/actions/runs/47847208360>
 - Capture de la protection de branche : ![Capture de la branche](screen/capture-branch.png)
+- Capture de la preuve du refus de push direct : ![Push direct refusé](screen/push-direct.png)
 - Findings Semgrep (règle, fichier:ligne, décision, justification) :
 - Findings Gitleaks (règle, fichier, décision, justification) :
 
