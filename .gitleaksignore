@@ -1,0 +1,3 @@
+# Cle PAPERVAULT_API_KEY factice, revoquee chez le fournisseur (simule).
+# Elle reste dans l'historique Git (commit d'import), le code lit maintenant la variable d'environnement.
+645ccb2eee8902ee22dde5740f1b82d759fb80fb:app/config.py:generic-api-key:8
