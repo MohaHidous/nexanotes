@@ -1,0 +1,10 @@
+# EXCEPTION NON ACTIVE : exemple prévu si la migration vers Flask 3 n'avait pas été possible.
+# CVE-2024-34069 (Werkzeug 2.2.2, corrigée en 3.0.3, impose Flask 3).
+#
+# Justification : migration vers Flask 3 impossible avant la livraison. La faille concerne le debugger
+#                 de Werkzeug, qui n'est jamais activé en production (gunicorn, pas de debug).
+# Responsable   : Hidous Mohamed
+# Ticket        : SEC-123
+# Expiration    : 90 jours maximum, voir SECURITY-POLICY.md
+#
+# CVE-2024-34069 exp:2027-03-08
