@@ -82,4 +82,5 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install checkov
-      - run: checkov -d infra/ -d k8s/
+      - run: checkov -d infra/
+      - run: checkov -d k8s/

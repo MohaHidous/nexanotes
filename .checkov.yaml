@@ -1,0 +1,22 @@
+skip-check:
+  # Terraform : bucket exports
+  # Raison : pas de service qui lit les notifications du bucket.
+  # Ticket : SEC-201 (revoir si un export doit declencher un traitement)
+  - CKV2_AWS_62
+
+  # Raison : la replication dans une 2e region sert a la reprise apres sinistre.
+  # Le bucket d'export est temporaire (suppression apres 90 jours) et la replication coute cher.
+  # Ticket : SEC-202 (a revoir si les exports deviennent critiques)
+  - CKV_AWS_144
+
+  # Terraform : security group admin
+  # Raison : il n'y a pas encore d'instance EC2 dans le TP, donc rien ne l'utilise.
+  # Il sera attache a la machine d'administration plus tard.
+  # Ticket : SEC-203
+  - CKV2_AWS_5
+
+  # Kubernetes : deployment nexanotes
+  # Raison : l'image n'est pas publiee dans un registre, donc pas de digest sha256.
+  # A corriger quand l'image sera poussee dans un registre.
+  # Ticket : SEC-204
+  - CKV_K8S_43
